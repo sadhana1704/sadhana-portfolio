@@ -1,0 +1,24 @@
+{
+  "name": "sadhana-saravanan-portfolio",
+  "version": "1.0.0",
+  "description": "Professional Personal Portfolio Website for Sadhana Saravanan",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "fullstack",
+    "python",
+    "django",
+    "ai"
+  ],
+  "author": "Sadhana Saravanan",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}

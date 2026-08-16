@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadhana Saravanan | Full-Stack Developer & AI Enthusiast | CSE Student</title>
+  <meta name="description" content="Portfolio of Sadhana Saravanan, 2nd-year CSE student at SNS College of Technology, aspiring full-stack developer (Python, Django) and AI enthusiast. Available for internships and freelance projects.">
+  <meta name="keywords" content="Sadhana Saravanan, Full Stack Developer, Python, Django, AI Enthusiast, SNS College of Technology, Web Developer, Portfolio, Freelancer">
+  <meta name="author" content="Sadhana Saravanan">
+
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sadhana Saravanan | Full-Stack Developer & AI Enthusiast">
+  <meta property="og:description" content="2nd-year CSE student passionate about crafting clean full-stack web applications and exploring practical AI-driven digital solutions.">
+  <meta property="og:image" content="assets/og-image.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%236366F1'/><text x='50%' y='55%' dominant-baseline='central' text-anchor='middle' font-family='sans-serif' font-size='50' font-weight='bold' fill='white'>SS</text></svg>">
+</head>
+<body>
+  <!-- Global SVG Symbols for Crisp, Zero-Dependency Icons -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="icon-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+      <rect x="2" y="9" width="4" height="12"></rect>
+      <circle cx="4" cy="4" r="2"></circle>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+      <polyline points="22,6 12,13 2,6"></polyline>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+      <polyline points="15 3 21 3 21 9"></polyline>
+      <line x1="10" y1="14" x2="21" y2="3"></line>
+    </symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="16 18 22 12 16 6"></polyline>
+      <polyline points="8 6 2 12 8 18"></polyline>
+    </symbol>
+    <symbol id="icon-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="4 17 10 11 4 5"></polyline>
+      <line x1="12" y1="19" x2="20" y2="19"></line>
+    </symbol>
+    <symbol id="icon-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+      <line x1="3" y1="9" x2="21" y2="9"></line>
+      <line x1="9" y1="21" x2="9" y2="9"></line>
+    </symbol>
+    <symbol id="icon-database" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+      <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+      <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+    </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+    </symbol>
+    <symbol id="icon-tool" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+    </symbol>
+    <symbol id="icon-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="8" r="7"></circle>
+      <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+    </symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+      <circle cx="9" cy="7" r="4"></circle>
+      <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+      <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+    </symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+      <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+    </symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="5" y1="12" x2="19" y2="12"></line>
+      <polyline points="12 5 19 12 12 19"></polyline>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </symbol>
+    <symbol id="icon-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+    </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"></circle>
+      <line x1="2" y1="12" x2="22" y2="12"></line>
+      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+    </symbol>
+    <symbol id="icon-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+      <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+      <line x1="6" y1="6" x2="6.01" y2="6"></line>
+      <line x1="6" y1="18" x2="6.01" y2="18"></line>
+    </symbol>
+    <symbol id="icon-graduation" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+      <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+    </symbol>
+  </svg>
+
+  <!-- Sticky Header / Navigation Bar -->
+  <header class="site-header" id="navbar">
+    <div class="container header-container">
+      <!-- Brand Logo -->
+      <a href="#hero" class="brand-logo" aria-label="Sadhana Saravanan Home">
+        <div class="logo-badge">SS</div>
+        <div class="logo-text">
+          <span class="logo-name">Sadhana S.</span>
+          <span class="logo-status">CSE Student</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+          <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Action Controls -->
+      <div class="header-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Dark / Light Theme" title="Toggle Theme">
+          <svg class="theme-icon theme-sun" width="18" height="18"><use href="#icon-sun"></use></svg>
+          <svg class="theme-icon theme-moon" width="18" height="18"><use href="#icon-moon"></use></svg>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="btn btn-sm btn-primary header-cta-btn">Let's Connect</a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle-btn" id="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Slide-out Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer-header">
+        <div class="logo-badge">SS</div>
+        <span class="mobile-brand-title">Sadhana Saravanan</span>
+        <button class="mobile-close-btn" id="mobile-close-btn" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#hero" class="mobile-nav-link active">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+          <li><a href="#achievements" class="mobile-nav-link">Achievements</a></li>
+          <li><a href="#services" class="mobile-nav-link">Services</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="#contact" class="btn btn-primary btn-block mobile-contact-cta">Get in Touch</a>
+      </div>
+    </div>
+    <div class="mobile-backdrop" id="mobile-backdrop"></div>
+  </header>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         1. HERO / HOME SECTION
+         =================================================================== -->
+    <section class="hero-section" id="hero">
+      <!-- Subtle Background Atmosphere Glows -->
+      <div class="ambient-glow glow-1"></div>
+      <div class="ambient-glow glow-2"></div>
+
+      <div class="container hero-container">
+        <!-- Hero Content Column -->
+        <div class="hero-content reveal">
+          <!-- Availability Pill -->
+          <div class="availability-badge">
+            <span class="status-dot pulse"></span>
+            <span class="badge-text">2nd-Year CSE Student &bull; Open for Internships & Freelance</span>
+          </div>
+
+          <!-- Main Intro Heading -->
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Sadhana Saravanan</span>
+          </h1>
+
+          <!-- Role Subheading -->
+          <div class="hero-role-wrapper">
+            <span class="role-badge">Computer Science Student</span>
+            <span class="role-divider">&bull;</span>
+            <span class="role-badge">Full-Stack Developer</span>
+            <span class="role-divider">&bull;</span>
+            <span class="role-badge">AI Enthusiast</span>
+          </div>
+
+          <!-- Authentic Summary -->
+          <p class="hero-description">
+            Aspiring software engineer currently in 2nd year at <strong>SNS College of Technology</strong>. Passionate about building functional full-stack web applications, exploring practical AI integrations, and solving real-world challenges through clean code and teamwork.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>View My Work</span>
+              <svg width="18" height="18"><use href="#icon-arrow-right"></use></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary btn-lg">
+              <span>Let's Work Together</span>
+            </a>
+          </div>
+
+          <!-- Social & Quick Action Links -->
+          <div class="hero-social-strip">
+            <span class="social-label">Connect with me:</span>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/sadhana-saravv/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn Profile">
+                <svg width="18" height="18"><use href="#icon-linkedin"></use></svg>
+              </a>
+              <a href="https://github.com/sadhanasaravanan" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile" title="GitHub Profile">
+                <svg width="18" height="18"><use href="#icon-github"></use></svg>
+              </a>
+              <a href="mailto:sadhanasaravv@gmail.com" class="social-icon-btn" aria-label="Email Sadhana" title="Email Me">
+                <svg width="18" height="18"><use href="#icon-mail"></use></svg>
+              </a>
+              <button class="social-icon-btn" id="hero-copy-email-btn" aria-label="Copy Email Address" title="Copy Email to Clipboard">
+                <svg width="18" height="18"><use href="#icon-copy"></use></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Visual / Profile Showcase Column -->
+        <div class="hero-visual reveal">
+          <div class="profile-card-wrapper">
+            <!-- Sleek Decorative Border Gradient Frame -->
+            <div class="profile-card">
+              <!-- Portrait Image Frame -->
+              <div class="portrait-image-frame">
+                <div class="portrait-glow"></div>
+                <div class="portrait-inner">
+                  <!-- Professional Full-Length Photo (Sadhana Saravanan) -->
+                  <img src="assets/profile.png" alt="Sadhana Saravanan — Computer Science Student & Full-Stack Developer" class="portrait-photo-img" loading="eager" decoding="async">
+                </div>
+              </div>
+
+              <!-- Floating Tech Chips around portrait -->
+              <div class="floating-chip chip-1" title="Python & Django Stack">
+                <span class="chip-dot dot-indigo"></span>
+                <span>Python & Django</span>
+              </div>
+              <div class="floating-chip chip-2" title="AI & Computer Vision Exploration">
+                <span class="chip-dot dot-cyan"></span>
+                <span>AI & OpenCV</span>
+              </div>
+              <div class="floating-chip chip-3" title="Active Hackathon Builder">
+                <span class="chip-dot dot-pink"></span>
+                <span>Hackathon Builder</span>
+              </div>
+
+              <!-- Profile Card Footer -->
+              <div class="profile-card-footer">
+                <div class="footer-status-line">
+                  <span class="dot-online"></span>
+                  <span class="status-location">Coimbatore, Tamil Nadu</span>
+                </div>
+                <div class="footer-college-tag">SNS College of Technology &bull; CSE '28</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Metrics Strip -->
+      <div class="container hero-stats-container">
+        <div class="stats-grid reveal" id="hero-stats-grid">
+          <!-- Dynamic Stats Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. ABOUT SECTION
+         =================================================================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal">
+          <span class="section-badge">Get to Know Me</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">A focused 2nd-year engineering student turning concepts into clean software solutions.</p>
+        </div>
+
+        <div class="about-grid">
+          <!-- Left: Narrative Text & Bio -->
+          <div class="about-narrative reveal">
+            <div class="bio-card">
+              <h3 class="bio-title">Building with Curiosity, Consistency & Clean Architecture</h3>
+              <div class="bio-paragraphs" id="about-paragraphs-container">
+                <!-- Injected by data.js -->
+              </div>
+
+              <!-- Quick Highlights Grid -->
+              <div class="about-pillars-grid" id="about-pillars-container">
+                <!-- Injected by data.js -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Education & Core Profile Card -->
+          <div class="about-side-column reveal">
+            <!-- Dedicated Education Card -->
+            <div class="education-card">
+              <div class="edu-card-header">
+                <div class="edu-icon-box">
+                  <svg width="24" height="24"><use href="#icon-graduation"></use></svg>
+                </div>
+                <div>
+                  <span class="edu-badge">Current Academic Journey</span>
+                  <h4 class="edu-degree">B.E. Computer Science and Engineering</h4>
+                </div>
+              </div>
+
+              <div class="edu-details">
+                <div class="edu-meta-row">
+                  <span class="edu-meta-label">Institution:</span>
+                  <strong class="edu-meta-val">SNS College of Technology</strong>
+                </div>
+                <div class="edu-meta-row">
+                  <span class="edu-meta-label">Current Standing:</span>
+                  <strong class="edu-meta-val text-accent">2nd Year (2024 — 2028)</strong>
+                </div>
+                <div class="edu-meta-row">
+                  <span class="edu-meta-label">Location:</span>
+                  <span class="edu-meta-val">Tamil Nadu, India</span>
+                </div>
+              </div>
+
+              <div class="edu-focus-area">
+                <span class="focus-title">Core Academic Coursework:</span>
+                <ul class="focus-list">
+                  <li><svg width="14" height="14"><use href="#icon-check"></use></svg> Data Structures & Algorithms</li>
+                  <li><svg width="14" height="14"><use href="#icon-check"></use></svg> Object-Oriented Programming (Java, Python)</li>
+                  <li><svg width="14" height="14"><use href="#icon-check"></use></svg> Database Management Systems (DBMS)</li>
+                  <li><svg width="14" height="14"><use href="#icon-check"></use></svg> Web Technologies & Software Design</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Quick Snapshot Card -->
+            <div class="quick-snapshot-card">
+              <h4 class="snapshot-title">Snapshot & Work Ethics</h4>
+              <ul class="snapshot-list">
+                <li>
+                  <span class="snapshot-bullet">⚡</span>
+                  <div>
+                    <strong>Continuous Learner</strong>
+                    <p>Constantly testing new web frameworks, API patterns, and AI tools.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="snapshot-bullet">🤝</span>
+                  <div>
+                    <strong>Team Collaborator</strong>
+                    <p>Experienced in high-pace hackathons and student organization leadership.</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="snapshot-bullet">🎯</span>
+                  <div>
+                    <strong>Realistic & Practical</strong>
+                    <p>Focused on shipping working prototypes that solve tangible user needs.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. SKILLS SECTION
+         =================================================================== -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal">
+          <span class="section-badge">Technical & Professional Toolset</span>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">Structured technical competencies honed through academic coursework, internships, and project builds.</p>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-filter-tabs reveal">
+          <button class="filter-tab-btn active" data-filter="all">All Skills</button>
+          <button class="filter-tab-btn" data-filter="programming">Programming</button>
+          <button class="filter-tab-btn" data-filter="web">Web & Backend</button>
+          <button class="filter-tab-btn" data-filter="database">Databases</button>
+          <button class="filter-tab-btn" data-filter="ai">AI & Tech</button>
+          <button class="filter-tab-btn" data-filter="tools">Dev Tools</button>
+          <button class="filter-tab-btn" data-filter="other">Design & Soft Skills</button>
+        </div>
+
+        <!-- Skills Grid Container -->
+        <div class="skills-grid" id="skills-grid-container">
+          <!-- Dynamic Skill Cards Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. PROJECTS SECTION
+         =================================================================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal">
+          <span class="section-badge">Featured Engineering Work</span>
+          <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">Practical applications built to address real-world needs across attendance tracking, precision agriculture, and AI vision.</p>
+        </div>
+
+        <!-- Projects Filter Tabs -->
+        <div class="projects-filter-tabs reveal">
+          <button class="project-tab-btn active" data-filter="all">All Projects (3)</button>
+          <button class="project-tab-btn" data-filter="web">Full-Stack Portals</button>
+          <button class="project-tab-btn" data-filter="ai">AI & Computer Vision</button>
+        </div>
+
+        <!-- Projects Grid Container -->
+        <div class="projects-grid" id="projects-grid-container">
+          <!-- Dynamic Project Cards Injected by JS -->
+        </div>
+
+        <!-- Easily Add More Projects Note -->
+        <div class="projects-add-note reveal">
+          <div class="add-note-content">
+            <svg width="20" height="20" class="text-accent"><use href="#icon-code"></use></svg>
+            <span>Have a new project to showcase? Simply update <code>js/data.js</code> and it appears here instantly.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. EXPERIENCE SECTION
+         =================================================================== -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal">
+          <span class="section-badge">Practical Industry Learning</span>
+          <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+          <p class="section-subtitle">Hands-on software development exposure and technical internship experience.</p>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="experience-timeline" id="experience-container">
+          <!-- Dynamic Experience Cards Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. ACHIEVEMENTS & LEADERSHIP SECTION
+         =================================================================== -->
+    <section class="section achievements-section" id="achievements">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal">
+          <span class="section-badge">Milestones & Extracurriculars</span>
+          <h2 class="section-title">Achievements & <span class="gradient-text">Leadership</span></h2>
+          <p class="section-subtitle">Competitive hackathon participations, campus leadership roles, and recognized service distinctions.</p>
+        </div>
+
+        <!-- Two-Column Showcase: Hackathons & Leadership -->
+        <div class="achievements-layout">
+          <!-- Column 1: Hackathons -->
+          <div class="achievements-column reveal">
+            <div class="column-header">
+              <div class="col-icon-box hackathon-icon-box">
+                <svg width="20" height="20"><use href="#icon-zap"></use></svg>
+              </div>
+              <h3 class="col-title">Hackathon Participations</h3>
+            </div>
+
+            <div class="achievements-cards-stack" id="hackathons-container">
+              <!-- Injected by data.js -->
+            </div>
+          </div>
+
+          <!-- Column 2: Leadership & Community -->
+          <div class="achievements-column reveal">
+            <div class="column-header">
+              <div class="col-icon-box leadership-icon-box">
+                <svg width="20" height="20"><use href="#icon-users"></use></svg>
+              </div>
+              <h3 class="col-title">Leadership & Community</h3>
+            </div>
+
+            <div class="achievements-cards-stack" id="leadership-container">
+              <!-- Injected by data.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. SERVICES / FREELANCING SECTION
+         =================================================================== -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal">
+          <span class="section-badge">Freelance & Collaborative Services</span>
+          <h2 class="section-title">What I Can <span class="gradient-text">Help You With</span></h2>
+          <p class="section-subtitle">Targeted technical solutions and development support for businesses, students, and early-stage founders.</p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="services-grid" id="services-grid-container">
+          <!-- Dynamic Service Cards Injected by JS -->
+        </div>
+
+        <!-- Freelance CTA Banner -->
+        <div class="services-cta-banner reveal">
+          <div class="banner-text">
+            <h3>Have a specific project or idea in mind?</h3>
+            <p>I'm available for freelance assignments, frontend/backend development, and student academic projects.</p>
+          </div>
+          <a href="#contact" class="btn btn-primary btn-lg">Start a Conversation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. CONTACT & HIRE ME SECTION
+         =================================================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal">
+          <span class="section-badge">Start a Conversation</span>
+          <h2 class="section-title">Let's Build <span class="gradient-text">Something Together</span></h2>
+          <p class="section-subtitle">Whether you're looking for an enthusiastic intern, a freelance developer, or a hackathon teammate, I'd love to connect!</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Contact Information & Socials -->
+          <div class="contact-info-card reveal">
+            <div class="info-card-header">
+              <span class="badge-status-dot"></span>
+              <h3>Get in Touch</h3>
+              <p>Feel free to reach out directly via email or drop a message via the form. I typically respond within 24 hours.</p>
+            </div>
+
+            <!-- Direct Contact Items -->
+            <div class="contact-details-list">
+              <!-- Email Item with Instant Copy -->
+              <div class="contact-detail-item">
+                <div class="detail-icon-box">
+                  <svg width="20" height="20"><use href="#icon-mail"></use></svg>
+                </div>
+                <div class="detail-content">
+                  <span class="detail-label">Email Address</span>
+                  <a href="mailto:sadhanasaravv@gmail.com" class="detail-value text-break">sadhanasaravv@gmail.com</a>
+                </div>
+                <button class="copy-email-btn" id="contact-copy-btn" title="Copy email address" aria-label="Copy email to clipboard">
+                  <svg width="16" height="16"><use href="#icon-copy"></use></svg>
+                  <span class="copy-tooltip">Copy</span>
+                </button>
+              </div>
+
+              <!-- Location Item -->
+              <div class="contact-detail-item">
+                <div class="detail-icon-box">
+                  <svg width="20" height="20"><use href="#icon-globe"></use></svg>
+                </div>
+                <div class="detail-content">
+                  <span class="detail-label">Location & Institution</span>
+                  <span class="detail-value">Coimbatore, Tamil Nadu &bull; SNS College of Tech</span>
+                </div>
+              </div>
+
+              <!-- Opportunity Type Item -->
+              <div class="contact-detail-item">
+                <div class="detail-icon-box">
+                  <svg width="20" height="20"><use href="#icon-briefcase"></use></svg>
+                </div>
+                <div class="detail-content">
+                  <span class="detail-label">Open For</span>
+                  <span class="detail-value">Internships, Freelance Dev, Hackathons & Tech Collabs</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links Grid -->
+            <div class="contact-social-section">
+              <span class="social-section-title">Professional Profiles:</span>
+              <div class="contact-social-badges">
+                <a href="https://www.linkedin.com/in/sadhana-saravv/" target="_blank" rel="noopener noreferrer" class="social-badge-btn">
+                  <svg width="18" height="18"><use href="#icon-linkedin"></use></svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/sadhanasaravanan" target="_blank" rel="noopener noreferrer" class="social-badge-btn">
+                  <svg width="18" height="18"><use href="#icon-github"></use></svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Contact Form -->
+          <div class="contact-form-card reveal">
+            <h3 class="form-card-title">Send a Message</h3>
+            <p class="form-card-subtitle">Fill out this quick form and I will get back to you promptly.</p>
+
+            <form class="contact-form" id="portfolio-contact-form" novalidate>
+              <!-- Name & Email Row -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="sender-name">Your Name <span class="required-star">*</span></label>
+                  <input type="text" id="sender-name" name="name" class="form-input" placeholder="e.g. Alex Johnson" required autocomplete="name">
+                  <span class="form-error-msg" id="name-error">Please enter your name.</span>
+                </div>
+                <div class="form-group">
+                  <label for="sender-email">Your Email <span class="required-star">*</span></label>
+                  <input type="email" id="sender-email" name="email" class="form-input" placeholder="e.g. alex@example.com" required autocomplete="email">
+                  <span class="form-error-msg" id="email-error">Please provide a valid email address.</span>
+                </div>
+              </div>
+
+              <!-- Service / Topic Interest -->
+              <div class="form-group">
+                <label for="service-interest">What are you interested in?</label>
+                <select id="service-interest" name="interest" class="form-input form-select">
+                  <option value="General Inquiry / Networking">General Inquiry / Networking</option>
+                  <option value="Internship Opportunity">Internship Opportunity</option>
+                  <option value="Website Development">Website Development</option>
+                  <option value="Python / Django Backend">Python / Django Backend</option>
+                  <option value="Portfolio Website Creation">Portfolio Website Creation</option>
+                  <option value="UI & Presentation Design">UI & Presentation Design</option>
+                  <option value="Student / Business Portal">Student / Business Portal</option>
+                  <option value="Hackathon Collaboration">Hackathon Collaboration</option>
+                </select>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="sender-message">Your Message <span class="required-star">*</span></label>
+                <textarea id="sender-message" name="message" class="form-input form-textarea" rows="5" placeholder="Describe your project, internship role, or inquiry..." required></textarea>
+                <span class="form-error-msg" id="message-error">Please enter a message (at least 10 characters).</span>
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" class="btn btn-primary btn-block submit-btn" id="contact-submit-btn">
+                <span class="btn-text">Send Message</span>
+                <svg width="18" height="18" class="btn-icon"><use href="#icon-arrow-right"></use></svg>
+                <div class="btn-spinner" style="display:none;"></div>
+              </button>
+
+              <p class="form-privacy-note">
+                🔒 Your email is used solely to respond to your message. No spam guaranteed.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top-row">
+        <!-- Brand & Tagline -->
+        <div class="footer-brand">
+          <div class="brand-logo footer-logo">
+            <div class="logo-badge">SS</div>
+            <div class="logo-text">
+              <span class="logo-name">Sadhana Saravanan</span>
+              <span class="logo-status">CSE Student &bull; SNS College of Tech</span>
+            </div>
+          </div>
+          <p class="footer-tagline">
+            Building practical full-stack solutions and exploring AI with clean code, dedication, and teamwork.
+          </p>
+        </div>
+
+        <!-- Quick Navigation -->
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#services">Services</a></li>
+          </ul>
+        </div>
+
+        <!-- Socials & Connect -->
+        <div class="footer-links-group">
+          <h4 class="footer-heading">Connect</h4>
+          <ul class="footer-social-list">
+            <li>
+              <a href="https://www.linkedin.com/in/sadhana-saravv/" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16"><use href="#icon-linkedin"></use></svg>
+                <span>LinkedIn</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/sadhanasaravanan" target="_blank" rel="noopener noreferrer">
+                <svg width="16" height="16"><use href="#icon-github"></use></svg>
+                <span>GitHub</span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:sadhanasaravv@gmail.com">
+                <svg width="16" height="16"><use href="#icon-mail"></use></svg>
+                <span>Email</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p class="copyright-text">
+          &copy; <span id="current-year">2026</span> <strong>Sadhana Saravanan</strong>. Crafted with clean HTML5, CSS3 & JavaScript.
+        </p>
+        <button class="back-to-top-btn" id="back-to-top-btn" aria-label="Back to top" title="Scroll back to top">
+          <svg width="16" height="16"><use href="#icon-arrow-up"></use></svg>
+          <span>Back to Top</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       INTERACTIVE MODALS & TOAST NOTIFICATIONS
+       =================================================================== -->
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-category-badge" id="modal-project-badge">Full-Stack Portal</span>
+          <h3 class="modal-title" id="modal-project-title">Project Title</h3>
+        </div>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-project-body">
+        <!-- Injected dynamically on click -->
+      </div>
+      <div class="modal-footer" id="modal-project-footer">
+        <!-- Links dynamically injected -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
